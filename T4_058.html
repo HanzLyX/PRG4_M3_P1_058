@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Penghitung Jumlah Klik - T4_058</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        p {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Aplikasi Penghitung Jumlah Klik</h1>
+    <button onclick="tambahKlik()">Klik</button>
+    <p>Jumlah klik: <span id="jumlahKlik">0</span></p>
+
+    <script>
+        let jumlah = 0;
+
+        function tambahKlik() {
+            jumlah++;
+            document.getElementById("jumlahKlik").textContent = jumlah;
+        }
+    </script>
+</body>
+</html>

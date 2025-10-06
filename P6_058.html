@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Tugas Interaktif</title>
+    <style>
+        body { font-family: Arial, sans-serif; 
+            margin: 30px; 
+        }
+        li { 
+            margin: 5px 0; 
+        }
+        .completed { 
+            text-decoration: line-through; 
+            color: gray; 
+        }
+    </style>
+    <script src="P6_058.js" defer></script>
+</head>
+<body>
+    <h1>Daftar Tugas Interaktif</h1>
+
+    <input type="text" id="inputTugas" placeholder="Masukkan tugas baru...">
+    <button onclick="tambahTugas()">Tambah</button>
+    <button onclick="tampilkanTugas()">Tampilkan</button>
+
+    <ul id="listTugas"></ul>
+</body>
+</html>

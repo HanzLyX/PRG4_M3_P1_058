@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tombol Pengubah Warna Latar Belakang - T5_058</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 120px;
+            transition: background-color 0.5s ease; /* efek halus saat ganti warna */
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: #333;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tombol Pengubah Warna Latar Belakang</h1>
+    <button onclick="ubahWarnaAcak()">Ubah Warna</button>
+
+    <script>
+        function warnaAcak() {
+            const huruf = '0123456789ABCDEF';
+            let warna = '#';
+            for (let i = 0; i < 6; i++) {
+                warna += huruf[Math.floor(Math.random() * 16)];
+            }
+            return warna;
+        }
+
+        function ubahWarnaAcak() {
+            const warnaBaru = warnaAcak();
+            document.body.style.backgroundColor = warnaBaru;
+        }
+    </script>
+</body>
+</html>
